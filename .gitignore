@@ -1,0 +1,9 @@
+~$*
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Private application documents
+*.docx
+Application-Email-Template.txt
